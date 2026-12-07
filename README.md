@@ -124,7 +124,7 @@ SHEEN Notes is built around one simple idea:
 
 ---
 
-## 📥 Download SHEEN Notes
+
 
 <div align="center">
 
@@ -146,22 +146,3 @@ Get the latest available release.
 
 [View all releases →](https://github.com/ratherjahanzeb/Sheen-Notes/releases)
 
-</div>
-
----
-
-## 🌐 Explore SHEEN
-
-<div align="center">
-
-**SHEEN Notes is a product by SHEEN SOMONELESE.**
-
-[Official Website](https://neverleftdevs.github.io/Sheen-Notes/) · [GitHub Repository](https://github.com/ratherjahanzeb/Sheen-Notes)
-
-<br>
-
-*Made with intention. Designed for your thoughts.*
-
-**© SHEEN SOMONELESE**
-
-</div>
